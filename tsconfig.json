@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    // Gera JS moderno compatível com Node recente.
+    "target": "ES2020",
+    // Mantém saída em CommonJS para execução com ts-node-dev.
+    "module": "CommonJS",
+    // Diretório raiz do código-fonte.
+    "rootDir": ".",
+    // Diretório de saída para build transpilado.
+    "outDir": "dist",
+    // Habilita checagens estritas de tipo.
+    "strict": true,
+    // Permite importação amigável de módulos CommonJS.
+    "esModuleInterop": true
+  }
+}
